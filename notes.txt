@@ -1,0 +1,8 @@
+Notes
+=====
+
+A new file added on 2026-12-11 for testing the CI/Delta workflow.
+
+bye team
+
+hi team
