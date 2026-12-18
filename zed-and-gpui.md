@@ -1,5 +1,7 @@
 # Zed and GPUI: How hard can it be to draw a semicolon?
 
+Hey everyone!
+
 The developers working on Atom had a puzzle. A video game could draw a whole
 three-dimensional world 120 times a second. Why did their text editor sometimes
 struggle to keep up with a page of code?
